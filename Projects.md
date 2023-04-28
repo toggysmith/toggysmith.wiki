@@ -21,7 +21,7 @@
   <tr></tr>
   <tr>
     <td><strong>Kino Banking System</strong><br/ ><i>Personal Project</i></td>
-    <td align="right" valign="top"><strong>April 2023<br /><a href="https://github.com/toggysmith/kino">Check out the repo →</a></strong></td>
+    <td align="right" valign="top"><strong>April 2023<br /><a href="https://github.com/toggysmith/kino-banking-system">Check out the repo →</a></strong></td>
   </tr>
   <tr>
     <td colspan="2">
@@ -46,7 +46,7 @@
   </tr>
   <tr>
     <td><strong>Welkarn</strong><br/ ><i>Personal Project</i></td>
-    <td align="right" valign="top"><strong>April 2023<br /><a href="https://github.com/toggysmith/Welkarn">Check out the repo →</a></strong></td>
+    <td align="right" valign="top"><strong>April 2023<br /><a href="https://github.com/toggysmith/welkarn">Check out the repo →</a></strong></td>
   </tr>
   <tr>
     <td colspan="2">
@@ -60,7 +60,7 @@
   </tr>
   <tr>
     <td><strong>Meridio</strong><br/ ><i>Personal Project</i></td>
-    <td align="right" valign="top"><strong>March 2023 - Present<br /><a href="https://github.com/toggysmith/Meridio">Check out the repo →</a></strong></td>
+    <td align="right" valign="top"><strong>March 2023 - Present<br /><a href="https://github.com/toggysmith/meridio">Check out the repo →</a></strong></td>
   </tr>
   <tr>
     <td colspan="2">
