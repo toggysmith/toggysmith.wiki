@@ -20,6 +20,19 @@
 <table>
   <tr></tr>
   <tr>
+    <td><strong>Streamline</strong><br/ ><i>Personal Project</i></td>
+    <td align="right" valign="top"><strong>28th April 2023<br /><a href="https://github.com/toggysmith/streamline">Check out the repo →</a></strong></td>
+  </tr>
+  <tr>
+    <td colspan="2">
+      <ul>
+        <li>Streamline is designed to streamline the entire process of setting up a new C++ project. Inspired by Rust's Cargo, Streamline lets you create a new CMake-based C++ project in seconds with a solid codebase layout, testing, and documentation generation so you can spend more time developing and less time fiddling around with CMake. All of Streamline's commands rely on scripts it generates when it creates a new project, so you're not locked into using Streamline and anyone can approach your project like a regular CMake project.</li>
+	<li><strong>Languages: </strong>Python</li>
+        <li><strong>Libraries: </strong><a href="https://click.palletsprojects.com">Click</a></li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
     <td><strong>Kino Banking System</strong><br/ ><i>Personal Project</i></td>
     <td align="right" valign="top"><strong>April 2023<br /><a href="https://github.com/toggysmith/kino-banking-system">Check out the repo →</a></strong></td>
   </tr>
