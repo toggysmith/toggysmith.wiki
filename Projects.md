@@ -58,17 +58,4 @@
       </ul>
     </td>
   </tr>
-  <tr>
-    <td><strong>Meridio</strong><br/ ><i>Personal Project</i></td>
-    <td align="right" valign="top"><strong>March 2023 - Present<br /><a href="https://github.com/toggysmith/meridio">Check out the repo →</a></strong></td>
-  </tr>
-  <tr>
-    <td colspan="2">
-      <ul>
-        <li>Creating a blog template that anyone can use as a launching point to create their own personal blog which they can host and deploy themselves.</strong></li>
-	<li><strong>Languages: </strong>Python, HTML, CSS</li>
-	<li><strong>Frameworks: </strong>Django, Tailwind CSS</li>
-      </ul>
-    </td>
-  </tr>
 </table>
