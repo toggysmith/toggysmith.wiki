@@ -107,11 +107,11 @@
         </li>
         <li>
           <strong>Languages:
-          </strong> TypeScript, HTML, CSS
+          </strong> JavaScript, HTML, CSS
         </li>
         <li>
           <strong>Frameworks:
-          </strong> Next.js, Tailwind CSS
+          </strong> Svelte, Sveltekit, Tailwind CSS
         </li>
       </ul>
     </td>
